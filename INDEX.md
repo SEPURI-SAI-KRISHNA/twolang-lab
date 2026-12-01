@@ -156,7 +156,7 @@ Status key: `[ ]` not started · `[~]` in progress · `[x]` done (notebook exist
 ### F. Exceptions
 - [x] T1 checked vs unchecked exceptions — the actual compiler-enforced difference → `java/15_checked_unchecked_exceptions.ipynb`
 - [x] T1 try-with-resources, `AutoCloseable`, suppressed exceptions → `java/16_try_with_resources.ipynb`
-- [ ] T2 `finally` silently swallowing a `return`/exception from `try` (the gotcha, deliberately shown)
+- [x] T2 `finally` silently swallowing a `return`/exception from `try` (the gotcha, deliberately shown) → `java/31_finally_swallows_return_exception.ipynb`
 - [ ] T3 exception chaining via `initCause`/constructor, preserving root cause across layers
 - [ ] T1 `assert` is disabled by default (needs `-ea`), and `AssertionError` extends `Error`, not `Exception`
 
@@ -190,4 +190,4 @@ Status key: `[ ]` not started · `[~]` in progress · `[x]` done (notebook exist
 
 ## Progress log
 
-_This is a snapshot of an actively-growing index. 60 of the full set of topics are released so far; more land incrementally. Full batch-by-batch history isn't published yet to avoid spoiling what's coming._
+_This is a snapshot of an actively-growing index. 61 of the full set of topics are released so far; more land incrementally. Full batch-by-batch history isn't published yet to avoid spoiling what's coming._

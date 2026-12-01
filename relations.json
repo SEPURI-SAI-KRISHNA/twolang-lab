@@ -161,6 +161,11 @@
       "kind": "related"
     },
     {
+      "a": "java/31_finally_swallows_return_exception",
+      "b": "java/16_try_with_resources",
+      "kind": "related"
+    },
+    {
       "a": "python/01_identity_smallint_string_interning",
       "b": "java/01_equals_vs_eq_string_pool",
       "kind": "compare",
