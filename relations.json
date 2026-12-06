@@ -71,6 +71,11 @@
       "kind": "related"
     },
     {
+      "a": "python/32_functools_toolkit",
+      "b": "python/10_functools_wraps_decorators",
+      "kind": "related"
+    },
+    {
       "a": "java/01_equals_vs_eq_string_pool",
       "b": "java/02_integer_autobox_cache",
       "kind": "related"
