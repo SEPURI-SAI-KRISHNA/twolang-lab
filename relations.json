@@ -176,6 +176,11 @@
       "kind": "related"
     },
     {
+      "a": "java/32_instanceof_pattern_matching",
+      "b": "java/18_switch_pattern_matching_sealed",
+      "kind": "related"
+    },
+    {
       "a": "python/01_identity_smallint_string_interning",
       "b": "java/01_equals_vs_eq_string_pool",
       "kind": "compare",
