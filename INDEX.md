@@ -165,7 +165,7 @@ Status key: `[ ]` not started · `[~]` in progress · `[x]` done (notebook exist
 - [x] T1 switch expressions + pattern matching for switch, `sealed` classes/interfaces (Java 17/21) working together → `java/18_switch_pattern_matching_sealed.ipynb`
 - [x] T1 text blocks (`"""`), record patterns / deconstruction (Java 21) → `java/19_text_blocks.ipynb`
 - [x] T2 `instanceof` pattern matching (no more manual cast) → `java/32_instanceof_pattern_matching.ipynb`
-- [ ] T2 helpful NullPointerException messages (Java 14+) — reading them to pinpoint the null in a chain
+- [x] T2 helpful NullPointerException messages (Java 14+) — reading them to pinpoint the null in a chain → `java/33_helpful_npe_messages.ipynb`
 - [ ] T1 default & static interface methods, and the diamond default-method conflict the compiler forces you to resolve via `InterfaceName.super.method()`
 
 ### H. JVM internals
@@ -190,4 +190,4 @@ Status key: `[ ]` not started · `[~]` in progress · `[x]` done (notebook exist
 
 ## Progress log
 
-_This is a snapshot of an actively-growing index. 64 of the full set of topics are released so far; more land incrementally. Full batch-by-batch history isn't published yet to avoid spoiling what's coming._
+_This is a snapshot of an actively-growing index. 65 of the full set of topics are released so far; more land incrementally. Full batch-by-batch history isn't published yet to avoid spoiling what's coming._
