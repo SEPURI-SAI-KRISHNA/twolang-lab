@@ -39,7 +39,7 @@ Status key: `[ ]` not started · `[~]` in progress · `[x]` done (notebook exist
 - [x] T1 `*args`/`**kwargs` unpacking edge cases, argument-order rules → `python/09_args_kwargs_unpacking.ipynb`
 - [x] T1 `functools.wraps`, decorators that lose metadata without it, decorators-with-arguments (double nesting) → `python/10_functools_wraps_decorators.ipynb`
 - [x] T2 `functools.lru_cache`/`cache`, `singledispatch`, `partial`, `reduce` → `python/32_functools_toolkit.ipynb`
-- [ ] T2 `nonlocal` vs `global`, function objects carrying their own `__dict__`/attributes
+- [x] T2 `nonlocal` vs `global`, function objects carrying their own `__dict__`/attributes → `python/33_nonlocal_vs_global.ipynb`
 - [ ] T3 decorator stacking order vs application order (bottom-up apply, top-down execute)
 
 ### D. Classes & OOP internals
@@ -190,4 +190,4 @@ Status key: `[ ]` not started · `[~]` in progress · `[x]` done (notebook exist
 
 ## Progress log
 
-_This is a snapshot of an actively-growing index. 65 of the full set of topics are released so far; more land incrementally. Full batch-by-batch history isn't published yet to avoid spoiling what's coming._
+_This is a snapshot of an actively-growing index. 66 of the full set of topics are released so far; more land incrementally. Full batch-by-batch history isn't published yet to avoid spoiling what's coming._

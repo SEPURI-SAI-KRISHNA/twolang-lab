@@ -76,6 +76,11 @@
       "kind": "related"
     },
     {
+      "a": "python/33_nonlocal_vs_global",
+      "b": "python/07_late_binding_closures",
+      "kind": "related"
+    },
+    {
       "a": "java/01_equals_vs_eq_string_pool",
       "b": "java/02_integer_autobox_cache",
       "kind": "related"
