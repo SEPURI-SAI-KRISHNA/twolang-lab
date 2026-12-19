@@ -169,7 +169,7 @@ Status key: `[ ]` not started · `[~]` in progress · `[x]` done (notebook exist
 - [ ] T1 default & static interface methods, and the diamond default-method conflict the compiler forces you to resolve via `InterfaceName.super.method()`
 
 ### H. JVM internals
-- [ ] T2 bytecode basics via `javap -c` — seeing what a for-loop / autobox / lambda actually compiles to
+- [x] T2 bytecode basics via `javap -c` — seeing what a for-loop / autobox / lambda actually compiles to → `java/34_bytecode_basics_javap.ipynb`
 - [ ] T2 class loading & classloader hierarchy (bootstrap/platform/app)
 - [ ] T3 JIT tiers, escape analysis / scalar replacement (stack-allocating objects that don't escape)
 - [ ] T3 lambda desugaring via `invokedynamic` (why lambdas aren't just anonymous classes under the hood)
@@ -190,4 +190,4 @@ Status key: `[ ]` not started · `[~]` in progress · `[x]` done (notebook exist
 
 ## Progress log
 
-_This is a snapshot of an actively-growing index. 66 of the full set of topics are released so far; more land incrementally. Full batch-by-batch history isn't published yet to avoid spoiling what's coming._
+_This is a snapshot of an actively-growing index. 67 of the full set of topics are released so far; more land incrementally. Full batch-by-batch history isn't published yet to avoid spoiling what's coming._

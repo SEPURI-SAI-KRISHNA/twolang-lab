@@ -186,6 +186,11 @@
       "kind": "related"
     },
     {
+      "a": "java/34_bytecode_basics_javap",
+      "b": "java/02_integer_autobox_cache",
+      "kind": "related"
+    },
+    {
       "a": "python/01_identity_smallint_string_interning",
       "b": "java/01_equals_vs_eq_string_pool",
       "kind": "compare",
