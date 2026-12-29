@@ -170,7 +170,7 @@ Status key: `[ ]` not started · `[~]` in progress · `[x]` done (notebook exist
 
 ### H. JVM internals
 - [x] T2 bytecode basics via `javap -c` — seeing what a for-loop / autobox / lambda actually compiles to → `java/34_bytecode_basics_javap.ipynb`
-- [ ] T2 class loading & classloader hierarchy (bootstrap/platform/app)
+- [x] T2 class loading & classloader hierarchy (bootstrap/platform/app) → `java/35_class_loading_classloaders.ipynb`
 - [ ] T3 JIT tiers, escape analysis / scalar replacement (stack-allocating objects that don't escape)
 - [ ] T3 lambda desugaring via `invokedynamic` (why lambdas aren't just anonymous classes under the hood)
 - [ ] T3 GC generational hypothesis, young/old gen, brief G1 vs ZGC contrast
@@ -190,4 +190,4 @@ Status key: `[ ]` not started · `[~]` in progress · `[x]` done (notebook exist
 
 ## Progress log
 
-_This is a snapshot of an actively-growing index. 68 of the full set of topics are released so far; more land incrementally. Full batch-by-batch history isn't published yet to avoid spoiling what's coming._
+_This is a snapshot of an actively-growing index. 69 of the full set of topics are released so far; more land incrementally. Full batch-by-batch history isn't published yet to avoid spoiling what's coming._
