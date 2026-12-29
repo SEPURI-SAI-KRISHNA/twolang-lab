@@ -49,7 +49,7 @@ Status key: `[ ]` not started · `[~]` in progress · `[x]` done (notebook exist
 - [ ] T1 why a `list` can't be a dict/set key — hashability requires immutability, and a tuple is only hashable if everything inside it is too
 - [x] T1 context managers: `__enter__`/`__exit__`, `contextlib.contextmanager`, `ExitStack` → `python/14_context_managers.ipynb`
 - [x] T1 dataclasses: `field(default_factory=...)`, `__post_init__`, `frozen=True`, generated `__eq__`/`__order__` → `python/15_dataclasses.ipynb`
-- [ ] T2 MRO / C3 linearization, cooperative `super()` in multiple inheritance (diamond problem)
+- [x] T2 MRO / C3 linearization, cooperative `super()` in multiple inheritance (diamond problem) → `python/34_mro_c3_linearization.ipynb`
 - [ ] T2 `__getattr__` vs `__getattribute__` vs `__setattr__`, attribute lookup order
 - [ ] T2 abstract base classes (`abc.ABC`, `@abstractmethod`), `__subclasshook__` / virtual subclassing
 - [ ] T2 `functools.total_ordering` — deriving comparisons from `__eq__` + one ordering method, and the real dispatch-overhead cost vs hand-writing all six
@@ -190,4 +190,4 @@ Status key: `[ ]` not started · `[~]` in progress · `[x]` done (notebook exist
 
 ## Progress log
 
-_This is a snapshot of an actively-growing index. 67 of the full set of topics are released so far; more land incrementally. Full batch-by-batch history isn't published yet to avoid spoiling what's coming._
+_This is a snapshot of an actively-growing index. 68 of the full set of topics are released so far; more land incrementally. Full batch-by-batch history isn't published yet to avoid spoiling what's coming._
