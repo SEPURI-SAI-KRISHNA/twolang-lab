@@ -81,6 +81,11 @@
       "kind": "related"
     },
     {
+      "a": "python/35_getattr_getattribute_setattr",
+      "b": "python/11_property_staticmethod_classmethod_descriptors",
+      "kind": "related"
+    },
+    {
       "a": "java/01_equals_vs_eq_string_pool",
       "b": "java/02_integer_autobox_cache",
       "kind": "related"
