@@ -51,7 +51,7 @@ Status key: `[ ]` not started · `[~]` in progress · `[x]` done (notebook exist
 - [x] T1 dataclasses: `field(default_factory=...)`, `__post_init__`, `frozen=True`, generated `__eq__`/`__order__` → `python/15_dataclasses.ipynb`
 - [x] T2 MRO / C3 linearization, cooperative `super()` in multiple inheritance (diamond problem) → `python/34_mro_c3_linearization.ipynb`
 - [x] T2 `__getattr__` vs `__getattribute__` vs `__setattr__`, attribute lookup order → `python/35_getattr_getattribute_setattr.ipynb`
-- [ ] T2 abstract base classes (`abc.ABC`, `@abstractmethod`), `__subclasshook__` / virtual subclassing
+- [x] T2 abstract base classes (`abc.ABC`, `@abstractmethod`), `__subclasshook__` / virtual subclassing → `python/36_abstract_base_classes.ipynb`
 - [ ] T2 `functools.total_ordering` — deriving comparisons from `__eq__` + one ordering method, and the real dispatch-overhead cost vs hand-writing all six
 - [ ] T3 metaclasses: `type()` as a class factory, custom `__new__` on a metaclass, `__init_subclass__` as the lightweight alternative
 - [ ] T3 `__class_getitem__` (what makes `list[int]` work at runtime)
@@ -190,4 +190,4 @@ Status key: `[ ]` not started · `[~]` in progress · `[x]` done (notebook exist
 
 ## Progress log
 
-_This is a snapshot of an actively-growing index. 70 of the full set of topics are released so far; more land incrementally. Full batch-by-batch history isn't published yet to avoid spoiling what's coming._
+_This is a snapshot of an actively-growing index. 71 of the full set of topics are released so far; more land incrementally. Full batch-by-batch history isn't published yet to avoid spoiling what's coming._
