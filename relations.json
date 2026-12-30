@@ -196,6 +196,11 @@
       "kind": "related"
     },
     {
+      "a": "java/35_class_loading_classloaders",
+      "b": "java/36_jpms_basics",
+      "kind": "related"
+    },
+    {
       "a": "python/01_identity_smallint_string_interning",
       "b": "java/01_equals_vs_eq_string_pool",
       "kind": "compare",
