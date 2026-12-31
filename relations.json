@@ -86,6 +86,11 @@
       "kind": "related"
     },
     {
+      "a": "python/36_abstract_base_classes",
+      "b": "python/37_protocol_vs_abc",
+      "kind": "related"
+    },
+    {
       "a": "java/01_equals_vs_eq_string_pool",
       "b": "java/02_integer_autobox_cache",
       "kind": "related"
